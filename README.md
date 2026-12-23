@@ -1,17 +1,14 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg?v=2">
-  <img alt="Setel Tecnologia — Setel One · Engenharia de Campo, Segurança Eletrônica e ERP" src="assets/banner-light.svg?v=2" width="100%">
-</picture>
+<img alt="Setel Tecnologia — Setel One · Engenharia de Campo, Segurança Eletrônica e ERP" src="assets/banner-stealth-v3.svg" width="100%">
 
 <p align="center">
-  <img alt="Vue 3" src="https://img.shields.io/badge/Vue%203-111820?style=flat-square&logo=vuedotjs&logoColor=10b981">
-  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-111820?style=flat-square&logo=javascript&logoColor=10b981">
-  <img alt="Python" src="https://img.shields.io/badge/Python-111820?style=flat-square&logo=python&logoColor=10b981">
-  <img alt="Spring Boot" src="https://img.shields.io/badge/Spring%20Boot-111820?style=flat-square&logo=springboot&logoColor=10b981">
-  <img alt="Rust" src="https://img.shields.io/badge/Rust-111820?style=flat-square&logo=rust&logoColor=10b981">
-  <img alt="MariaDB" src="https://img.shields.io/badge/MariaDB-111820?style=flat-square&logo=mariadb&logoColor=10b981">
-  <img alt="Docker" src="https://img.shields.io/badge/Docker-111820?style=flat-square&logo=docker&logoColor=10b981">
-  <img alt="Curitiba · PR" src="https://img.shields.io/badge/Curitiba%20%C2%B7%20PR-10b981?style=flat-square&labelColor=111820">
+  <img alt="Vue 3" src="https://img.shields.io/badge/Vue%203-0b1017?style=flat-square&logo=vuedotjs&logoColor=10b981&labelColor=05070a">
+  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-0b1017?style=flat-square&logo=javascript&logoColor=10b981&labelColor=05070a">
+  <img alt="Python" src="https://img.shields.io/badge/Python-0b1017?style=flat-square&logo=python&logoColor=10b981&labelColor=05070a">
+  <img alt="Spring Boot" src="https://img.shields.io/badge/Spring%20Boot-0b1017?style=flat-square&logo=springboot&logoColor=10b981&labelColor=05070a">
+  <img alt="Rust" src="https://img.shields.io/badge/Rust-0b1017?style=flat-square&logo=rust&logoColor=10b981&labelColor=05070a">
+  <img alt="MariaDB" src="https://img.shields.io/badge/MariaDB-0b1017?style=flat-square&logo=mariadb&logoColor=10b981&labelColor=05070a">
+  <img alt="Docker" src="https://img.shields.io/badge/Docker-0b1017?style=flat-square&logo=docker&logoColor=10b981&labelColor=05070a">
+  <img alt="Curitiba · PR" src="https://img.shields.io/badge/Curitiba-PR-10b981?style=flat-square&labelColor=05070a">
 </p>
 
 A **Setel Tecnologia**, de Curitiba/PR, constrói software para empresas de segurança eletrônica, engenharia de campo, telecomunicações e gestão condominial. Negócios em que venda, instalação e contrato recorrente precisam falar a mesma língua.
@@ -62,10 +59,7 @@ O **Setel One** integra do orçamento técnico ao faturamento recorrente em uma 
 
 ## Arquitetura
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/arch-dark.svg">
-  <img alt="Arquitetura: Setel One Web (Vue 3 e JavaScript) e apps móveis consomem a API em Python, Spring Boot e Rust, com MariaDB, Redis e Docker" src="assets/arch-light.svg" width="100%">
-</picture>
+<img alt="Arquitetura: Setel One Web (Vue 3 e JavaScript) e apps móveis consomem a API em Python, Spring Boot e Rust, com MariaDB, Redis e Docker" src="assets/arch-stealth-v3.svg" width="100%">
 
 ## Repositórios públicos e contato
 
