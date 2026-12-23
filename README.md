@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img alt="Setel Tecnologia — Setel One · Engenharia de Campo, Segurança Eletrônica e ERP" src="assets/banner-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg?v=2">
+  <img alt="Setel Tecnologia — Setel One · Engenharia de Campo, Segurança Eletrônica e ERP" src="assets/banner-light.svg?v=2" width="100%">
 </picture>
 
 <p align="center">
