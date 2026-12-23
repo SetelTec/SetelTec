@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 260" width="1000" height="260" role="img" aria-labelledby="t d">
 <title id="t">Arquitetura da plataforma Setel One</title>
-<desc id="d">Experiência: Setel One Web (Vue 3) e apps móveis OS Campo e Comercial. Aplicação: API e motor de regras em Python / Frappe. Dados e infraestrutura: MariaDB, Redis e Docker.</desc>
+<desc id="d">Experiência: Setel One Web (Vue 3 e JavaScript) e apps móveis OS Campo e Comercial. Aplicação: API e motor de regras em Python, Spring Boot e Rust. Dados e infraestrutura: MariaDB, Redis e Docker.</desc>
 <style>
   text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif}
   .mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace}
@@ -23,16 +23,16 @@
 <text x="28" y="38" font-size="11" letter-spacing="2" class="mono acc">EXPERIÊNCIA</text><path d="M28 50h248" stroke="#1e293b" stroke-width="1.5"/>
 <text x="376" y="38" font-size="11" letter-spacing="2" class="mono acc">APLICAÇÃO</text><path d="M376 50h248" stroke="#1e293b" stroke-width="1.5"/>
 <text x="724" y="38" font-size="11" letter-spacing="2" class="mono acc">DADOS &amp; INFRA</text><path d="M724 50h248" stroke="#1e293b" stroke-width="1.5"/>
-<rect x="28" y="66" width="248" height="76" rx="10" class="card"/><circle cx="46" cy="97.0" r="3.5" class="acc"/><text x="60" y="102.0" font-size="15" font-weight="600" class="fg">Setel One Web</text><text x="60" y="122.0" font-size="12" class="mut">Vue 3</text>
+<rect x="28" y="66" width="248" height="76" rx="10" class="card"/><circle cx="46" cy="97.0" r="3.5" class="acc"/><text x="60" y="102.0" font-size="15" font-weight="600" class="fg">Setel One Web</text><text x="60" y="122.0" font-size="12" class="mut">Vue 3 · JavaScript</text>
 <rect x="28" y="158" width="248" height="76" rx="10" class="card"/><circle cx="46" cy="189.0" r="3.5" class="acc"/><text x="60" y="194.0" font-size="15" font-weight="600" class="fg">Apps Móveis</text><text x="60" y="214.0" font-size="12" class="mut">OS Campo &amp; Comercial</text>
-<rect x="376" y="66" width="248" height="168" rx="10" class="card"/><circle cx="394" cy="143.0" r="3.5" class="acc"/><text x="408" y="148.0" font-size="15" font-weight="600" class="fg">API &amp; Motor de Regras</text><text x="408" y="168.0" font-size="12" class="mut">Python / Frappe</text>
+<rect x="376" y="66" width="248" height="168" rx="10" class="card"/><circle cx="394" cy="143.0" r="3.5" class="acc"/><text x="408" y="148.0" font-size="15" font-weight="600" class="fg">API &amp; Motor de Regras</text><text x="408" y="168.0" font-size="12" class="mut">Python · Spring Boot · Rust</text>
 <rect x="724" y="66" width="248" height="48" rx="10" class="card"/><circle cx="742" cy="90.0" r="3.5" class="acc"/><text x="756" y="95.0" font-size="15" font-weight="600" class="fg">MariaDB</text>
 <rect x="724" y="126" width="248" height="48" rx="10" class="card"/><circle cx="742" cy="150.0" r="3.5" class="acc"/><text x="756" y="155.0" font-size="15" font-weight="600" class="fg">Redis (Cache &amp; Filas)</text>
 <rect x="724" y="186" width="248" height="48" rx="10" class="card"/><circle cx="742" cy="210.0" r="3.5" class="acc"/><text x="756" y="215.0" font-size="15" font-weight="600" class="fg">Docker</text>
 <g fill="none" stroke="#10b981" stroke-width="1.5"><path d="M276 104H376"/><path d="M276 196H376"/><path d="M624 150h50V90h50M674 150h50"/><path d="M368 99l7 5-7 5M368 191l7 5-7 5M716 85l7 5-7 5M716 145l7 5-7 5"/></g>
 </g><g class="sm">
-<rect x="20" y="14" width="960" height="64" rx="12" class="card"/><rect x="20" y="28" width="7" height="36" class="acc"/><text x="500" y="58" font-size="36" font-weight="600" text-anchor="middle" class="fg">Web (Vue 3) + Apps Móveis</text>
-<rect x="20" y="98" width="960" height="64" rx="12" class="card"/><rect x="20" y="112" width="7" height="36" class="acc"/><text x="500" y="142" font-size="36" font-weight="600" text-anchor="middle" class="fg">API Python / Frappe</text>
+<rect x="20" y="14" width="960" height="64" rx="12" class="card"/><rect x="20" y="28" width="7" height="36" class="acc"/><text x="500" y="58" font-size="36" font-weight="600" text-anchor="middle" class="fg">Web (Vue 3 · JavaScript) + Apps Móveis</text>
+<rect x="20" y="98" width="960" height="64" rx="12" class="card"/><rect x="20" y="112" width="7" height="36" class="acc"/><text x="500" y="142" font-size="36" font-weight="600" text-anchor="middle" class="fg">API Python · Spring Boot · Rust</text>
 <rect x="20" y="182" width="960" height="64" rx="12" class="card"/><rect x="20" y="196" width="7" height="36" class="acc"/><text x="500" y="226" font-size="36" font-weight="600" text-anchor="middle" class="fg">MariaDB · Redis · Docker</text>
 <path d="M500 78v20" stroke="#10b981" stroke-width="5"/>
 <path d="M500 162v20" stroke="#10b981" stroke-width="5"/>

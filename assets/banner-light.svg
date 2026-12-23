@@ -27,10 +27,12 @@
 <text x="56" y="156" font-size="50" font-weight="700" letter-spacing="-1" class="fg">Setel Tecnologia</text>
 <text x="56" y="192" font-size="17" class="mut">Setel One · Engenharia de Campo, Segurança Eletrônica &amp; ERP</text>
 <rect x="56" y="214" width="68" height="28" rx="14" class="card"/><text x="90.0" y="232.5" font-size="12.5" text-anchor="middle" class="mut">Vue 3</text>
-<rect x="132" y="214" width="76" height="28" rx="14" class="card"/><text x="170.0" y="232.5" font-size="12.5" text-anchor="middle" class="mut">Python</text>
-<rect x="216" y="214" width="76" height="28" rx="14" class="card"/><text x="254.0" y="232.5" font-size="12.5" text-anchor="middle" class="mut">Frappe</text>
-<rect x="300" y="214" width="88" height="28" rx="14" class="card"/><text x="344.0" y="232.5" font-size="12.5" text-anchor="middle" class="mut">MariaDB</text>
-<rect x="396" y="214" width="76" height="28" rx="14" class="card"/><text x="434.0" y="232.5" font-size="12.5" text-anchor="middle" class="mut">Docker</text>
+<rect x="132" y="214" width="92" height="28" rx="14" class="card"/><text x="178.0" y="232.5" font-size="12.5" text-anchor="middle" class="mut">JavaScript</text>
+<rect x="232" y="214" width="76" height="28" rx="14" class="card"/><text x="270.0" y="232.5" font-size="12.5" text-anchor="middle" class="mut">Python</text>
+<rect x="316" y="214" width="98" height="28" rx="14" class="card"/><text x="365.0" y="232.5" font-size="12.5" text-anchor="middle" class="mut">Spring Boot</text>
+<rect x="422" y="214" width="60" height="28" rx="14" class="card"/><text x="452.0" y="232.5" font-size="12.5" text-anchor="middle" class="mut">Rust</text>
+<rect x="490" y="214" width="88" height="28" rx="14" class="card"/><text x="534.0" y="232.5" font-size="12.5" text-anchor="middle" class="mut">MariaDB</text>
+<rect x="586" y="214" width="76" height="28" rx="14" class="card"/><text x="624.0" y="232.5" font-size="12.5" text-anchor="middle" class="mut">Docker</text>
 <path d="M56 281h16" stroke="#047857" stroke-width="2"/><text x="82" y="285" font-size="12" letter-spacing="1.5" class="mono mut">CURITIBA, PR · 25°25'S 49°16'W</text>
 <g fill="none" stroke="#047857" stroke-width="1.5" opacity=".55"><path d="M845 160H768Q760 160 760 152V86"/><path d="M995 160h77q8 0 8-8V86"/><path d="M845 160H768q-8 0-8 8v66"/><path d="M995 160h77q8 0 8 8v66"/><path d="M920 130V74"/></g>
 <rect x="837" y="122" width="166" height="76" rx="14" fill="none" stroke="#047857" stroke-opacity=".25"/>

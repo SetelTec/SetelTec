@@ -5,8 +5,10 @@
 
 <p align="center">
   <img alt="Vue 3" src="https://img.shields.io/badge/Vue%203-111820?style=flat-square&logo=vuedotjs&logoColor=10b981">
+  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-111820?style=flat-square&logo=javascript&logoColor=10b981">
   <img alt="Python" src="https://img.shields.io/badge/Python-111820?style=flat-square&logo=python&logoColor=10b981">
-  <img alt="Frappe / ERPNext" src="https://img.shields.io/badge/Frappe%20%2F%20ERPNext-111820?style=flat-square&logo=frappe&logoColor=10b981">
+  <img alt="Spring Boot" src="https://img.shields.io/badge/Spring%20Boot-111820?style=flat-square&logo=springboot&logoColor=10b981">
+  <img alt="Rust" src="https://img.shields.io/badge/Rust-111820?style=flat-square&logo=rust&logoColor=10b981">
   <img alt="MariaDB" src="https://img.shields.io/badge/MariaDB-111820?style=flat-square&logo=mariadb&logoColor=10b981">
   <img alt="Docker" src="https://img.shields.io/badge/Docker-111820?style=flat-square&logo=docker&logoColor=10b981">
   <img alt="Curitiba · PR" src="https://img.shields.io/badge/Curitiba%20%C2%B7%20PR-10b981?style=flat-square&labelColor=111820">
@@ -62,7 +64,7 @@ O **Setel One** integra do orçamento técnico ao faturamento recorrente em uma 
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/arch-dark.svg">
-  <img alt="Arquitetura: Setel One Web e apps móveis consomem a API em Python/Frappe, com MariaDB, Redis e Docker" src="assets/arch-light.svg" width="100%">
+  <img alt="Arquitetura: Setel One Web (Vue 3 e JavaScript) e apps móveis consomem a API em Python, Spring Boot e Rust, com MariaDB, Redis e Docker" src="assets/arch-light.svg" width="100%">
 </picture>
 
 ## Repositórios públicos e contato
