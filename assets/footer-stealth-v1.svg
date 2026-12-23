@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 56" width="1200" height="56" role="img" aria-labelledby="t">
+<title id="t">Setel Tecnologia · Setel One — Curitiba, PR — ti@seteltecnologia.com.br</title>
+<style>
+  text{font-family:Consolas,'SFMono-Regular',Menlo,monospace}
+  .sm{display:none}
+  @media (max-width:600px){.lg{display:none}.sm{display:inline}}
+</style>
+<defs>
+  <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0.5H0.5V24" fill="none" stroke="#1C2A3A" stroke-opacity="0.45"/></pattern>
+</defs>
+<rect x="0.5" y="0.5" width="1199" height="55" rx="10" fill="#0B1017"/>
+<rect x="0.5" y="0.5" width="1199" height="55" rx="10" fill="url(#grid)"/>
+<rect x="0.5" y="0.5" width="1199" height="55" rx="10" fill="none" stroke="#1C2A3A"/>
+<path d="M48 49v6M96 49v6M144 49v6M192 49v6M240 49v6M288 49v6M336 49v6M384 49v6M432 49v6M480 49v6M528 49v6M576 49v6M624 49v6M672 49v6M720 49v6M768 49v6M816 49v6M864 49v6M912 49v6M960 49v6M1008 49v6M1056 49v6M1104 49v6M1152 49v6" stroke="#243447"/>
+<g class="lg" font-size="10" letter-spacing="0.14em">
+  <circle cx="28" cy="28" r="3" fill="#10B981"/>
+  <text x="40" y="31.5" fill="#8B9BB0">SETEL TECNOLOGIA · SETEL ONE</text>
+  <text x="1176" y="31.5" text-anchor="end" fill="#5C6D82">CURITIBA, PR — 25°25'S 49°16'W · ti@seteltecnologia.com.br</text>
+</g>
+<g class="sm" font-size="26">
+  <circle cx="28" cy="28" r="7" fill="#10B981"/>
+  <text x="48" y="37" fill="#8B9BB0">SETEL TECNOLOGIA · SETEL ONE</text>
+  <text x="1176" y="37" text-anchor="end" fill="#5C6D82">CURITIBA, PR</text>
+</g>
+</svg>

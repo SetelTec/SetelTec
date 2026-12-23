@@ -61,5 +61,14 @@ O **Setel One** integra do orçamento técnico ao faturamento recorrente em uma 
 
 ## Repositórios públicos e contato
 
-- [`setel-portaria-webhook-examples`](https://github.com/SetelTec/setel-portaria-webhook-examples) — exemplos de integração por webhook para portaria.
-- Contato: [ti@seteltecnologia.com.br](mailto:ti@seteltecnologia.com.br)
+| Repositório | Foco | Tipo |
+| :--- | :--- | :--- |
+| [`setel-portaria-webhook-examples`](https://github.com/SetelTec/setel-portaria-webhook-examples) | Integração via webhook para controle de portaria e tratamento de eventos. | Exemplos de integração |
+
+<p align="left">
+  <a href="mailto:ti@seteltecnologia.com.br"><img alt="Contato: ti@seteltecnologia.com.br" src="https://img.shields.io/badge/CONTATO-ti%40seteltecnologia.com.br-10b981?style=flat-square&labelColor=05070a"></a>
+  <img alt="Localização: Curitiba, PR" src="https://img.shields.io/badge/LOCALIZA%C3%87%C3%83O-Curitiba%2C%20PR-0b1017?style=flat-square&labelColor=05070a">
+  <img alt="Status: Sistemas proprietários · Código fechado" src="https://img.shields.io/badge/STATUS-Sistemas%20propriet%C3%A1rios%20%C2%B7%20C%C3%B3digo%20fechado-0b1017?style=flat-square&labelColor=05070a">
+</p>
+
+<img alt="Setel Tecnologia · Setel One — Curitiba, PR — ti@seteltecnologia.com.br" src="assets/footer-stealth-v1.svg" width="100%">
