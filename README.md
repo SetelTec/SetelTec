@@ -1,67 +1,52 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg" />
-  <img alt="Setel Tecnologia — Curitiba, PR" src="./assets/header-light.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img alt="Setel Tecnologia" src="assets/banner-light.svg">
 </picture>
 
-<br />
+# Setel Tecnologia
 
-Somos de **Curitiba, PR**, e desenvolvemos software para empresas de segurança eletrônica, engenharia de campo, telecomunicações e administração condominial.
+Empresa de Curitiba/PR com atuação em engenharia de campo, segurança eletrônica e CFTV.
 
-Nosso trabalho nasceu da necessidade prática de substituir planilhas soltas e integrar, em uma única base, o ciclo real de operação: orçamento técnico, estoque reservado para obra, ordens de serviço em campo, faturamento e contratos recorrentes.
+## Tecnologias
 
-> Os repositórios principais são privados por conterem código proprietário. Este perfil reúne o andamento dos projetos, capturas reais de telas em ambiente de demonstração e repositórios públicos com exemplos técnicos e integrações.
+`Vue 3` · `Python` · `Frappe` · `MariaDB` · `Docker`
 
----
+## Setel One
 
-## O que estamos construindo
+O Setel One é a nossa plataforma de gestão operacional. Ela é organizada em módulos que atendem o trabalho de campo, o relacionamento comercial e a administração.
 
-| Projeto | Estágio atual | Descrição |
-| :--- | :--- | :--- |
-| **ERP interno (ERPSetel)** | Em uso interno / homologação | Operação da própria Setel: comercial, compras, almoxarifado, financeiro, fiscal (NF-e/NFS-e/Pix) e engenharia de campo. |
-| **Setel One** | Em desenvolvimento ativo | Plataforma multi-empresa para integradoras e prestadoras de serviço, com ativação modular por plano e gestão de usuários. |
-| **Projetos de CFTV** | Funcional (em evolução) | Desenho de plantas de câmeras sobre mapa de satélite ou planta baixa com cálculo de alcance, cabeamento, carga PoE e lista de materiais. |
-| **Gestão condominial e portaria** | Em homologação | Contratos recorrentes, preventivas, postos/rondas, registro de portaria (visitantes, Uber/99, iFood e encomendas), área do síndico e webhook para câmeras LPR/faciais. |
+## Módulos
 
----
+### Operação e engenharia
 
-## Capturas reais (ambiente de demonstração)
+- **OS em Campo:** ordens de serviço com precificação automática, checklist e assinatura digital
+- **Projetos de CFTV**
+- **Condomínios**
 
-*Todas as telas abaixo foram capturadas diretamente do sistema em execução usando dados fictícios.*
+### Comercial e suprimentos
 
-### Painel principal — Setel One
-<img src="./assets/screenshots/setel-one-dashboard.png" alt="Painel principal Setel One" width="100%" />
+- **CRM**
+- **Estoque/WMS**
 
-### Projetos de CFTV (planta, cones de visão, cabeamento e orçamento)
-<img src="./assets/screenshots/cftv-projetos.png" alt="Projetos de CFTV Setel One" width="100%" />
+### Gestão e administração
 
-### Controle de portaria (visitantes, aplicativos, encomendas e integração de câmeras)
-<img src="./assets/screenshots/portaria-controle.png" alt="Controle de Portaria Setel One" width="100%" />
+- **Central de Alçadas**
+- **Financeiro/Fiscal**
+- **Patrimônio**
+- **UNI SETEL**
 
----
+### Apps móveis
 
-## Visão geral da arquitetura
+- **OS Campo**
+- **Comercial**
+
+## Arquitetura
 
 ```mermaid
 flowchart LR
-    UI["Setel One Web UI<br/>(Interface modular)"] --> API["Frappe / ERPNext v16<br/>(APIs REST + RBAC)"]
-    CAM["Câmeras LPR / Leitores Faciais<br/>(Intelbras, Hikvision, Control iD)"] -->|Webhook HTTP + Token| API
-    APP["App Técnico em Campo<br/>(OS, GPS, Checklists)"] -->|API REST| API
-    API --> DB[("MariaDB<br/>(Base isolada por cliente)")]
-    API --> CACHE[("Redis<br/>(Cache e filas)")]
+    WEB["Interface web<br/>Vue 3"] --> API["Aplicação e APIs<br/>Python / Frappe"]
+    APPS["Apps móveis<br/>OS Campo e Comercial"] --> API
+    API --> DB[("MariaDB")]
 ```
 
----
-
-## Repositórios públicos
-
-- [`setel-portaria-webhook-examples`](https://github.com/SetelTec/setel-portaria-webhook-examples) — Exemplos funcionais em Python, Node.js e cURL + JSON Schema para integrar câmeras LPR e leitores faciais ao webhook de portaria.
-
-## Tecnologias utilizadas
-
-`Python` · `JavaScript` · `Frappe` · `ERPNext` · `MariaDB` · `Redis` · `Docker` · `Nginx` · `Linux`
-
-## Contato
-
-- **Localização:** Curitiba, PR — Brasil
-- **E-mail técnico / comercial:** `ti@seteltecnologia.com.br`
+A interface web e os aplicativos móveis consomem as APIs da aplicação, desenvolvida em Python sobre o framework Frappe, com persistência em MariaDB. O ambiente é conteinerizado com Docker.
