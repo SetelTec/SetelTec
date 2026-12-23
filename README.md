@@ -1,6 +1,6 @@
 <img alt="Setel Tecnologia — Setel One · Engenharia de Campo, Segurança Eletrônica e ERP" src="assets/banner-stealth-v3.svg" width="100%">
 
-<p align="center">
+<p>
   <img alt="Vue 3" src="https://img.shields.io/badge/Vue%203-0b1017?style=flat-square&logo=vuedotjs&logoColor=10b981&labelColor=05070a">
   <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-0b1017?style=flat-square&logo=javascript&logoColor=10b981&labelColor=05070a">
   <img alt="Python" src="https://img.shields.io/badge/Python-0b1017?style=flat-square&logo=python&logoColor=10b981&labelColor=05070a">
@@ -57,7 +57,7 @@ O **Setel One** integra do orçamento técnico ao faturamento recorrente em uma 
 
 ## Arquitetura
 
-<img alt="Arquitetura: Setel One Web (Vue 3 e JavaScript) e apps móveis consomem a API em Python, com MariaDB, Redis e Docker" src="assets/arch-stealth-v3.svg" width="100%">
+<img alt="Arquitetura do Setel One: web em Vue 3 e JavaScript e apps móveis acessam a API em Python, com MariaDB como banco de dados e Docker como infraestrutura" src="assets/arch-stealth-v3.svg" width="100%">
 
 ## Repositórios públicos e contato
 

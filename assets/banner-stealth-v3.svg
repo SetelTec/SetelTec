@@ -1,68 +1,79 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-labelledby="t d">
 <title id="t">Setel Tecnologia</title>
-<desc id="d">Setel One: nó central conectado a OS Campo, CFTV, WMS, Fiscal e Mobile. Curitiba, PR.</desc>
+<desc id="d">Engenharia de campo, segurança eletrônica e CFTV. Esquema do Setel One ligado a OS Campo, CFTV, WMS, Fiscal e Mobile. Curitiba, PR.</desc>
 <style>
-  text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif}
-  .mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace}
-  .fg{fill:#f8fafc} .mut{fill:#8b9bb0} .acc{fill:#10b981}
-  .card{fill:#0b1017;stroke:#1e293b;stroke-width:1}
+  text{font-family:'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif}
+  .mono{font-family:Consolas,monospace}
   .sm{display:none}
   @media (max-width:600px){.lg{display:none}.sm{display:inline}}
 </style>
 <defs>
-  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#05070a"/><stop offset="1" stop-color="#0b1017"/></linearGradient>
-  <radialGradient id="glow" gradientUnits="userSpaceOnUse" cx="920" cy="160" r="300"><stop offset="0" stop-color="#10b981" stop-opacity=".09"/><stop offset="1" stop-color="#10b981" stop-opacity="0"/></radialGradient>
-  <radialGradient id="vig" cx=".5" cy=".5" r=".72"><stop offset=".55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".65"/></radialGradient>
-  <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#131c27" stroke-width="1"/></pattern>
+  <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0.5H0.5V24" fill="none" stroke="#131C27" stroke-width="1"/></pattern>
+  <radialGradient id="vig" cx="0.5" cy="0.5" r="0.72"><stop offset="0.45" stop-color="#000000" stop-opacity="0"/><stop offset="1" stop-color="#000000" stop-opacity="0.35"/></radialGradient>
+  <radialGradient id="glow" gradientUnits="userSpaceOnUse" cx="96" cy="96" r="150"><stop offset="0" stop-color="#10B981" stop-opacity="0.07"/><stop offset="1" stop-color="#10B981" stop-opacity="0"/></radialGradient>
+  <clipPath id="panel"><rect x="24" y="24" width="1152" height="272" rx="14"/></clipPath>
+  <g id="mono">
+    <path d="M12 0H52L64 12V52L52 64H12L0 52V12Z" fill="#0B1017" stroke="#10B981" stroke-width="2.5"/>
+    <path d="M13 3.5H51" stroke="#FFFFFF" stroke-opacity="0.08"/>
+    <path d="M47 16H17V32H47V48H17" fill="none" stroke="#10B981" stroke-width="5" stroke-linejoin="miter" stroke-linecap="square"/>
+  </g>
 </defs>
-<rect width="1200" height="320" rx="10" fill="url(#bg)"/>
-<rect width="1200" height="320" rx="10" fill="url(#grid)"/>
-<rect width="1200" height="320" rx="10" fill="url(#glow)"/>
-<rect width="1200" height="320" rx="10" fill="url(#vig)"/>
-<rect x=".5" y=".5" width="1199" height="319" rx="9.5" fill="none" stroke="#1e293b"/>
+
+<rect width="1200" height="320" fill="#05070A"/>
+<rect x="24" y="24" width="1152" height="272" rx="14" fill="#0B1017"/>
+<g clip-path="url(#panel)">
+  <rect x="24" y="24" width="1152" height="272" fill="url(#grid)" opacity="0.55"/>
+  <rect x="24" y="24" width="1152" height="272" fill="url(#vig)"/>
+  <rect x="24" y="24" width="1152" height="272" fill="url(#glow)"/>
+</g>
+<rect x="24" y="24" width="1152" height="272" rx="14" fill="none" stroke="#1C2A3A"/>
+<path d="M48 290v6M96 290v6M144 290v6M192 290v6M240 290v6M288 290v6M336 290v6M384 290v6M432 290v6M480 290v6M528 290v6M576 290v6M624 290v6M672 290v6M720 290v6M768 290v6M816 290v6M864 290v6M912 290v6M960 290v6M1008 290v6M1056 290v6M1104 290v6M1152 290v6" stroke="#1C2A3A"/>
+
 <g class="lg">
-<path d="M14 28V14h14M1172 14h14v14M1186 292v14h-14M28 306H14v-14" fill="none" stroke="#10b981" stroke-opacity=".45"/>
-<g transform="translate(56 38) scale(1)">
-  <rect width="56" height="56" rx="6" fill="#05070a" stroke="#1e293b"/>
-  <path d="M42 14H20l-6 6v5l6 5h16l6 5v2l-6 5H14" fill="none" stroke="#10b981" stroke-width="5" stroke-linejoin="miter"/>
+<path d="M44 48h8M48 44v8M1148 48h8M1152 44v8M44 272h8M48 268v8M1148 272h8M1152 268v8" stroke="#2A3B52"/>
+<path d="M48 260H1152" stroke="#1C2A3A"/>
+
+<use href="#mono" x="64" y="64"/>
+<path d="M137 84v24M143 90v18M149 87v21" stroke="#243447" stroke-width="2"/>
+<text x="166" y="108" font-size="34" font-weight="800" letter-spacing="-0.02em" fill="#F2F5F7">Setel Tecnologia</text>
+<text x="64" y="162" font-size="12" font-weight="600" letter-spacing="0.22em" fill="#8B9BB0">ENGENHARIA DE CAMPO · SEGURANÇA ELETRÔNICA · CFTV</text>
+<rect x="64" y="178" width="48" height="2" fill="#10B981"/>
+
+<g fill="#0B1017" stroke="#243447">
+  <rect x="64" y="205" width="72" height="28" rx="7"/><rect x="144" y="205" width="106" height="28" rx="7"/><rect x="258" y="205" width="82" height="28" rx="7"/><rect x="348" y="205" width="94" height="28" rx="7"/><rect x="450" y="205" width="84" height="28" rx="7"/>
 </g>
-<text x="56" y="154" font-size="50" font-weight="700" letter-spacing="-1" class="fg">Setel Tecnologia</text>
-<text x="56" y="188" font-size="16" class="mut">Setel One · Engenharia de Campo, Segurança Eletrônica &amp; ERP</text>
-<rect x="56" y="212" width="64" height="28" rx="5" class="card"/><text x="88.0" y="230.5" font-size="12.5" text-anchor="middle" class="mut">Vue 3</text>
-<rect x="128" y="212" width="92" height="28" rx="5" class="card"/><text x="174.0" y="230.5" font-size="12.5" text-anchor="middle" class="mut">JavaScript</text>
-<rect x="228" y="212" width="72" height="28" rx="5" class="card"/><text x="264.0" y="230.5" font-size="12.5" text-anchor="middle" class="mut">Python</text>
-<rect x="308" y="212" width="82" height="28" rx="5" class="card"/><text x="349.0" y="230.5" font-size="12.5" text-anchor="middle" class="mut">MariaDB</text>
-<rect x="398" y="212" width="72" height="28" rx="5" class="card"/><text x="434.0" y="230.5" font-size="12.5" text-anchor="middle" class="mut">Docker</text>
-<path d="M56 278h16" stroke="#10b981" stroke-width="2"/><text x="82" y="282" font-size="12" letter-spacing="1.5" class="mono mut">CURITIBA, PR · 25°25'S 49°16'W</text>
-<g fill="none" stroke="#1e293b"><circle cx="920" cy="160" r="70" stroke-dasharray="2 6"/><circle cx="920" cy="160" r="116" opacity=".6" stroke-dasharray="1 9"/><path d="M920 190v100M906 290h28"/></g>
-<g fill="none" stroke="#10b981" stroke-width="1.25" stroke-opacity=".45"><path d="M920 130V70"/><path d="M880 130L842 92H820"/><path d="M960 130l38-38h22"/><path d="M880 190l-38 46H820"/><path d="M960 190l38 46h22"/></g>
-<rect x="838" y="124" width="164" height="72" rx="8" fill="none" stroke="#10b981" stroke-opacity=".18"/>
-<rect x="844" y="130" width="152" height="60" rx="5" fill="#05070a" stroke="#10b981" stroke-opacity=".8"/>
-<text x="920" y="158" font-size="15" font-weight="700" letter-spacing="2" text-anchor="middle" class="fg">SETEL ONE</text>
-<text x="920" y="176" font-size="9.5" letter-spacing="1.5" text-anchor="middle" class="mono mut">NÚCLEO</text>
-<rect x="700" y="74" width="120" height="36" rx="5" class="card"/><path d="M700 83V101" stroke="#10b981" stroke-width="2"/><text x="760" y="96.5" font-size="13" font-weight="600" text-anchor="middle" class="fg">OS Campo</text>
-<rect x="860" y="34" width="120" height="36" rx="5" class="card"/><path d="M860 43V61" stroke="#10b981" stroke-width="2"/><text x="920" y="56.5" font-size="13" font-weight="600" text-anchor="middle" class="fg">Mobile</text>
-<rect x="1020" y="74" width="120" height="36" rx="5" class="card"/><path d="M1140 83V101" stroke="#10b981" stroke-width="2"/><text x="1080" y="96.5" font-size="13" font-weight="600" text-anchor="middle" class="fg">CFTV</text>
-<rect x="700" y="218" width="120" height="36" rx="5" class="card"/><path d="M700 227V245" stroke="#10b981" stroke-width="2"/><text x="760" y="240.5" font-size="13" font-weight="600" text-anchor="middle" class="fg">WMS</text>
-<rect x="1020" y="218" width="120" height="36" rx="5" class="card"/><path d="M1140 227V245" stroke="#10b981" stroke-width="2"/><text x="1080" y="240.5" font-size="13" font-weight="600" text-anchor="middle" class="fg">Fiscal</text>
-<circle cx="920" cy="130" r="7.8" class="acc" opacity=".14"/><circle cx="920" cy="130" r="3" class="acc"/>
-<circle cx="880" cy="130" r="7.8" class="acc" opacity=".14"/><circle cx="880" cy="130" r="3" class="acc"/>
-<circle cx="960" cy="130" r="7.8" class="acc" opacity=".14"/><circle cx="960" cy="130" r="3" class="acc"/>
-<circle cx="880" cy="190" r="7.8" class="acc" opacity=".14"/><circle cx="880" cy="190" r="3" class="acc"/>
-<circle cx="960" cy="190" r="7.8" class="acc" opacity=".14"/><circle cx="960" cy="190" r="3" class="acc"/>
-<circle cx="920" cy="70" r="7.8" class="acc" opacity=".14"/><circle cx="920" cy="70" r="3" class="acc"/>
-<circle cx="820" cy="92" r="7.8" class="acc" opacity=".14"/><circle cx="820" cy="92" r="3" class="acc"/>
-<circle cx="1020" cy="92" r="7.8" class="acc" opacity=".14"/><circle cx="1020" cy="92" r="3" class="acc"/>
-<circle cx="820" cy="236" r="7.8" class="acc" opacity=".14"/><circle cx="820" cy="236" r="3" class="acc"/>
-<circle cx="1020" cy="236" r="7.8" class="acc" opacity=".14"/><circle cx="1020" cy="236" r="3" class="acc"/>
+<g fill="#10B981"><circle cx="76" cy="219" r="2.5"/><circle cx="156" cy="219" r="2.5"/><circle cx="270" cy="219" r="2.5"/><circle cx="360" cy="219" r="2.5"/><circle cx="462" cy="219" r="2.5"/></g>
+<g font-size="12.5" font-weight="600" fill="#C7D2DE">
+  <text x="85" y="223.5">Vue 3</text><text x="165" y="223.5">JavaScript</text><text x="279" y="223.5">Python</text><text x="369" y="223.5">MariaDB</text><text x="471" y="223.5">Docker</text>
 </g>
+
+<text class="mono" x="64" y="273" font-size="10" letter-spacing="0.14em" fill="#5C6D82">CURITIBA, PR — 25°25'S 49°16'W</text>
+<text class="mono" x="1136" y="273" font-size="9.5" letter-spacing="0.08em" text-anchor="end" fill="#5C6D82">FIG.01 — NÚCLEO OPERACIONAL / TELEMETRIA EM TEMPO REAL</text>
+
+<g fill="none" stroke="#10B981" stroke-opacity="0.45" stroke-width="1.25">
+  <path d="M816 88H886V132"/><path d="M1000 80H950V132"/><path d="M982 162H1084V144"/><path d="M950 176V224H988"/><path d="M886 176V220H832"/>
+</g>
+<rect x="854" y="132" width="128" height="44" rx="8" fill="#0B1017" stroke="#10B981" stroke-width="1.5"/>
+<circle cx="866" cy="154" r="2.5" fill="#10B981"/>
+<text x="925" y="158.5" font-size="13" font-weight="800" letter-spacing="0.18em" text-anchor="middle" fill="#F2F5F7">SETEL ONE</text>
+<g fill="#05070A" stroke="#243447">
+  <rect x="712" y="72" width="104" height="32" rx="6"/><rect x="1000" y="64" width="104" height="32" rx="6"/><rect x="1032" y="112" width="104" height="32" rx="6"/><rect x="988" y="208" width="104" height="32" rx="6"/><rect x="728" y="204" width="104" height="32" rx="6"/>
+</g>
+<g font-size="11" font-weight="600" letter-spacing="0.08em" text-anchor="middle" fill="#C7D2DE">
+  <text x="764" y="92">OS CAMPO</text><text x="1052" y="84">CFTV</text><text x="1084" y="132">WMS</text><text x="1040" y="228">FISCAL</text><text x="780" y="224">MOBILE</text>
+</g>
+<g fill="#0B1017" stroke="#10B981">
+  <rect x="813.5" y="85.5" width="5" height="5"/><rect x="997.5" y="77.5" width="5" height="5"/><rect x="1081.5" y="141.5" width="5" height="5"/><rect x="985.5" y="221.5" width="5" height="5"/><rect x="829.5" y="217.5" width="5" height="5"/>
+</g>
+<g fill="#10B981"><circle cx="886" cy="132" r="3"/><circle cx="950" cy="132" r="3"/><circle cx="982" cy="162" r="3"/><circle cx="950" cy="176" r="3"/><circle cx="886" cy="176" r="3"/></g>
+
+<circle cx="672.5" cy="96.5" r="3" fill="#10B981"/>
+<circle cx="672.5" cy="96.5" r="7" fill="none" stroke="#10B981" stroke-opacity="0.25"/>
+</g>
+
 <g class="sm">
-<g transform="translate(56 58) scale(2)">
-  <rect width="56" height="56" rx="6" fill="#05070a" stroke="#1e293b"/>
-  <path d="M42 14H20l-6 6v5l6 5h16l6 5v2l-6 5H14" fill="none" stroke="#10b981" stroke-width="5" stroke-linejoin="miter"/>
-</g>
-<text x="206" y="146" font-size="96" font-weight="700" letter-spacing="-2" class="fg" textLength="900" lengthAdjust="spacingAndGlyphs">Setel Tecnologia</text>
-<text x="56" y="232" font-size="46" class="mut">Engenharia de Campo,</text>
-<text x="56" y="288" font-size="46" class="mut">Segurança Eletrônica &amp; ERP</text>
+<use href="#mono" transform="translate(64 48) scale(1.25)"/>
+<text x="64" y="212" font-size="100" font-weight="800" letter-spacing="-0.02em" fill="#F2F5F7">Setel Tecnologia</text>
+<text x="64" y="268" font-size="40" font-weight="600" fill="#8B9BB0">Engenharia de campo · Segurança · CFTV</text>
 </g>
 </svg>
