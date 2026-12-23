@@ -36,15 +36,27 @@ O **Setel One** integra do orçamento técnico ao faturamento recorrente em uma 
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
-      <a href="assets/screenshots/setel-one-dashboard.png"><img src="assets/screenshots/setel-one-dashboard.png" alt="Painel executivo do Setel One" width="100%"></a>
-      <br><sub><b>Visão executiva</b> — pendências, caixa projetado e operação em uma tela. Dados de demonstração.</sub>
+      <a href="assets/screenshots/setel-one-dashboard.png"><img src="assets/screenshots/setel-one-dashboard.png" alt="Tela Hoje do Setel One no tema Setel Executive" width="100%"></a>
+      <br><sub><b>Hoje</b> — indicadores, pendências e caixa projetado em uma tela.</sub>
     </td>
     <td width="50%" valign="top">
-      <a href="assets/screenshots/cftv-projetos.png"><img src="assets/screenshots/cftv-projetos.png" alt="Construtor de projetos de CFTV" width="100%"></a>
-      <br><sub><b>Projetos de CFTV</b> — cobertura de câmeras, cabeamento e estimativa do projeto. Projeto modelo.</sub>
+      <a href="assets/screenshots/cftv-projetos.png"><img src="assets/screenshots/cftv-projetos.png" alt="Construtor de projetos de CFTV com lista de materiais" width="100%"></a>
+      <br><sub><b>Projetos de CFTV</b> — planta, cobertura das câmeras, cabeamento e lista de materiais em painel retrátil.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="assets/screenshots/os-campo.png"><img src="assets/screenshots/os-campo.png" alt="Quadro de despacho de ordens de serviço" width="100%"></a>
+      <br><sub><b>OS em Campo</b> — despacho das ordens de serviço por situação, técnico e prioridade.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="assets/screenshots/financeiro.png"><img src="assets/screenshots/financeiro.png" alt="Financeiro gerencial no tema claro" width="100%"></a>
+      <br><sub><b>Financeiro</b> — fluxo projetado, inadimplência e receita recorrente, no tema claro.</sub>
     </td>
   </tr>
 </table>
+
+<sub>Telas do Setel One com dados fictícios de demonstração.</sub>
 
 ## Arquitetura
 
