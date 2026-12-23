@@ -4,8 +4,6 @@
   <img alt="Vue 3" src="https://img.shields.io/badge/Vue%203-0b1017?style=flat-square&logo=vuedotjs&logoColor=10b981&labelColor=05070a">
   <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-0b1017?style=flat-square&logo=javascript&logoColor=10b981&labelColor=05070a">
   <img alt="Python" src="https://img.shields.io/badge/Python-0b1017?style=flat-square&logo=python&logoColor=10b981&labelColor=05070a">
-  <img alt="Spring Boot" src="https://img.shields.io/badge/Spring%20Boot-0b1017?style=flat-square&logo=springboot&logoColor=10b981&labelColor=05070a">
-  <img alt="Rust" src="https://img.shields.io/badge/Rust-0b1017?style=flat-square&logo=rust&logoColor=10b981&labelColor=05070a">
   <img alt="MariaDB" src="https://img.shields.io/badge/MariaDB-0b1017?style=flat-square&logo=mariadb&logoColor=10b981&labelColor=05070a">
   <img alt="Docker" src="https://img.shields.io/badge/Docker-0b1017?style=flat-square&logo=docker&logoColor=10b981&labelColor=05070a">
   <img alt="Curitiba · PR" src="https://img.shields.io/badge/Curitiba-PR-10b981?style=flat-square&labelColor=05070a">
@@ -59,7 +57,7 @@ O **Setel One** integra do orçamento técnico ao faturamento recorrente em uma 
 
 ## Arquitetura
 
-<img alt="Arquitetura: Setel One Web (Vue 3 e JavaScript) e apps móveis consomem a API em Python, Spring Boot e Rust, com MariaDB, Redis e Docker" src="assets/arch-stealth-v3.svg" width="100%">
+<img alt="Arquitetura: Setel One Web (Vue 3 e JavaScript) e apps móveis consomem a API em Python, com MariaDB, Redis e Docker" src="assets/arch-stealth-v3.svg" width="100%">
 
 ## Repositórios públicos e contato
 
